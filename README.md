@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Fraiser Feng 👋
 
-<!--
-**FraiserFeng/FraiserFeng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 7th-grade student passionate about **AI for Science (AI4S)** — exploring how machine learning and data science can help solve real-world scientific problems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 Featured AI4S Projects
+
+ 
+
+*(More projects and experiment notes are on the way!)*
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+- **Languages:** Python
+- **Data & AI:** Jupyter Notebook, NumPy, Pandas, Scikit-learn, PyTorch *(按实际用过的删减)*
+- **Visualization:** Matplotlib, Seaborn
+- **Version Control:** Git, GitHub
+
+---
+
+### 🌱 Currently Exploring
+
+- Deepening my understanding of foundational math & machine learning algorithms.
+- Applying AI models to  .
+- Documenting my experiments and learning process openly on GitHub.
+
+---
+
+*Thanks for visiting my portfolio! Feel free to explore my repositories.*
